@@ -1,0 +1,1 @@
+Здесь будет описана установка openstack (undercloud + overcloud)
